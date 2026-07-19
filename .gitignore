@@ -1,0 +1,7 @@
+.next/
+out/
+node_modules/
+*.log
+.screenshots/
+*.tsbuildinfo
+.netlify/
